@@ -1,0 +1,6 @@
+{
+  "name": "Navi Photography",
+  "description": "Production-grade photography website and portfolio platform for Navi Photography by Cyril Bastin A, featuring dark luxury aesthetics, gallery with masonry layout and lightbox, services, booking engine, contact management, authentication, user dashboard, favorites, and comprehensive admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
